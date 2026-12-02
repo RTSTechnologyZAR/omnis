@@ -1,0 +1,18 @@
+# Release binaries and local model weights are distributed separately.
+*.exe
+*.gguf
+*.safetensors
+*.ckpt
+*.onnx
+
+# Local environments and generated outputs.
+.venv/
+venv/
+jarvis_env/
+omnis-builds/
+omnis_patch_backups/
+bin/
+obj/
+__pycache__/
+*.pyc
+.env
